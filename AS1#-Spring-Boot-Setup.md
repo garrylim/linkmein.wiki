@@ -23,4 +23,8 @@ Unzip the project you generated. Open Eclipse development import the file as exi
 
 Then Right-click and build your pom.xml file.
 
-## 4. Configure your 
+## 4. Configure your `application.properties`
+Create a new schema for your database accordingly. Example i created my database schema as `linkmein`
+in phpMyAdmin since im using XAMPP.
+
+In the code **MUST** ensure that your username and password for databse are same as your phpMyAdmin username and password.
