@@ -150,5 +150,6 @@ public class CommonController {
 ## 10. Run Application
 right-click your main program, then `Run As` > `2 Java Application`
 
-https://user-images.githubusercontent.com/40072417/196372097-097d4b95-1a05-40af-bdc8-b79ae004d026.mp4
+
+![task1](https://user-images.githubusercontent.com/40072417/196373016-0b2ca0db-ed18-4e2b-a245-8b79e92088af.gif)
 
