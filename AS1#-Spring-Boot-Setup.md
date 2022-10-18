@@ -50,8 +50,9 @@ How to configure XAMPP phpMyAdmin user and password refer to `phpMyAdmin user co
 
 ## 5. Creating your Homepage, Login page, Signup page
 First create a directoreis (`webapp` , `WEB-INF` , `jsp`) in `src` > `main` directory by this project directory structure
-
 ```
 src > main > webapp > WEB-INF > jsp
-
 ```
+
+Then copy all your frontend `.html` file into (`webapp` > `WEB-INF` > `jsp`)directory.
+Rename your `.html` pages file to `.jsp` files.
