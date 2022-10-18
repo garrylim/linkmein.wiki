@@ -43,3 +43,6 @@ spring.jpa.properties.hibernate.format_sql=true
 spring.mvc.view.prefix: /WEB-INF/jsp/
 spring.mvc.view.suffix: .jsp
 ```
+
+**Additional**
+How to configure XAMPP phpMyAdmin user and password refer to `phpMyAdmin user configuration` wiki page.
