@@ -47,3 +47,11 @@ spring.mvc.view.suffix: .jsp
 **Additional**
 
 How to configure XAMPP phpMyAdmin user and password refer to `phpMyAdmin user configuration` wiki page.
+
+## 5. Creating your Homepage, Login page, Signup page
+First create a directoreis (`webapp` , `WEB-INF` , `jsp`) in `src` > `main` directory by this project directory structure
+
+```
+src > main > webapp > WEB-INF > jsp
+
+```
