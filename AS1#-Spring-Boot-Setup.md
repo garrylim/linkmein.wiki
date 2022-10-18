@@ -3,8 +3,11 @@
 Add these dependencies to your project :
 
 * Spring Web
+
 * Spring Boot DevTools
+
 * MySQL Driver
+
 * Spring Data JPA
 
 ## 2. Download Eclipse
@@ -16,3 +19,8 @@ Installation Step:
 3. Proceed the installation
 
 ## 3. Prepare project for eclipse IDE
+Unzip the project you generated. Open Eclipse development import the file as existing Mavern project.
+
+Then Right-click and build your pom.xml file.
+
+## 4. Configure your 
