@@ -31,13 +31,13 @@ in phpMyAdmin since im using XAMPP.
 In the code **MUST** ensure that your username and password for databse are same as your phpMyAdmin username and password.
 
 `spring.datasource.url=jdbc:mysql://localhost:3306/linkmein`
-`spring.datasource.username=root`
-`spring.datasource.password=12345`
-`spring.datasource.driver=com.mysql.cj.jdbc.Driver`
-`spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQLInnoDBDialect`
+spring.datasource.username=root`
+spring.datasource.password=12345`
+spring.datasource.driver=com.mysql.cj.jdbc.Driver`
+spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQLInnoDBDialect`
 
-`spring.jpa.hibernate.ddl-auto=update`
-`spring.jpa.properties.hibernate.format_sql=true`
+spring.jpa.hibernate.ddl-auto=update`
+spring.jpa.properties.hibernate.format_sql=true`
 
-`spring.mvc.view.prefix: /WEB-INF/jsp/`
-`spring.mvc.view.suffix: .jsp`
+spring.mvc.view.prefix: /WEB-INF/jsp/`
+spring.mvc.view.suffix: .jsp`
