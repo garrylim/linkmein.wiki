@@ -3,11 +3,8 @@
 Add these dependencies to your project :
 
 * Spring Web
-
 * Spring Boot DevTools
-
 * MySQL Driver
-
 * Spring Data JPA
 
 ## 2. Download Eclipse
