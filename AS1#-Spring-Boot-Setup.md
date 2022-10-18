@@ -45,4 +45,5 @@ spring.mvc.view.suffix: .jsp
 ```
 
 **Additional**
+
 How to configure XAMPP phpMyAdmin user and password refer to `phpMyAdmin user configuration` wiki page.
