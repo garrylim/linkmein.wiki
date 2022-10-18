@@ -3,8 +3,8 @@ You have been approached by ‘ABC Jobs Pte Ltd’ as a website developer to dev
 
 ## Assignment 1
 task:
-* Create jsp form
 * Setup spring boot with eclipse
+* Create jsp form
 * Save the submited data to databse
 
 ## Assignment 2
