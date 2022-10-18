@@ -146,3 +146,9 @@ public class CommonController {
     		<version>1.2</version>
 		</dependency>
 ```
+
+## 10. Run Application
+right-click your main program, then `Run As` > `2 Java Application`
+
+https://user-images.githubusercontent.com/40072417/196372097-097d4b95-1a05-40af-bdc8-b79ae004d026.mp4
+
