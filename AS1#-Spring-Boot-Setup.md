@@ -1,1 +1,1 @@
-## 1. Generate project with Spring Initializr `start.spring.io`
+## 1. Generate project with Spring Initializr > `start.spring.io`
