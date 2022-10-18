@@ -30,7 +30,7 @@ in phpMyAdmin since im using XAMPP.
 **NOTE:**
 In the code **MUST** ensure that your username and password for databse are same as your phpMyAdmin username and password.
 
-```eclipse,jpa,java
+```eclipse,java
 spring.datasource.url=jdbc:mysql://localhost:3306/linkmein
 spring.datasource.username=root
 spring.datasource.password=12345
