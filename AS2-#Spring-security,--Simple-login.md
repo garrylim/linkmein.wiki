@@ -174,3 +174,132 @@ This is where we want user landing once they sucessfuly sign-in. In this page we
 ```
 ## 6.Create a custom UserDetails class to implement UserDetails
 Spring Security requires and implementation of `Userdetails` interface in order to know about the authenticated user information. So here we created `CustomUserDetails` class in your service package.
+```javascript
+public class CustomUserDetails implements UserDetails {
+	
+	private User user;
+	
+	public CustomUserDetails(User user) {
+		this.user = user;
+	}
+
+	@Override
+	public Collection<? extends GrantedAuthority> getAuthorities() {
+		return null;
+	}
+
+	@Override
+	public String getPassword() {
+		return user.getPassword();
+	}
+
+	@Override
+	public String getUsername() {
+		return user.getUsername();
+	}
+
+	@Override
+	public boolean isAccountNonExpired() {
+		return true;
+	}
+
+	@Override
+	public boolean isAccountNonLocked() {
+		return true;
+	}
+
+	@Override
+	public boolean isCredentialsNonExpired() {
+		return true;
+	}
+
+	@Override
+	public boolean isEnabled() {
+		return true;
+	}
+}
+```
+
+## 7. Create an implementation class for `userDetailsService`
+Here i made an implementation class of `UserDetailsService` interface defined by Spring security.
+```
+public class UserDetailsServiceImp implements UserDetailsService {
+	
+	@Autowired
+	private UserRepository userRepository;
+
+	@Override
+	public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+		User user = userRepository.findUserByEmail(username);
+		
+		if(user == null) {
+			throw new UsernameNotFoundException("user not found.");
+		}
+		
+		return new CustomUserDetails(user);
+	}
+}
+```
+
+## 8. Configure Spring Security Authentication and Authorzation
+we need to add some code for authentication and authorization in `SecurityConfig.java` class below is the change code of `SecurityConfig.java` class file.
+
+```javascript
+@Configuration
+@EnableWebSecurity
+public class SecurityConfig {
+	
+	@Bean
+	public UserDetailsService userDetailsService() {
+		return new UserDetailsServiceImpl();
+	}
+	
+	@Bean
+	public BCryptPasswordEncoder passwordEncoder() {
+		return new BCryptPasswordEncoder();
+	}
+	
+	@Bean
+	public DaoAuthenticationProvider authenticationProvider() {
+		DaoAuthenticationProvider auth = new DaoAuthenticationProvider();
+		
+		auth.setUserDetailsService(userDetailsService());
+		auth.setPasswordEncoder(passwordEncoder());
+		
+		return auth;
+	}
+	
+	@Bean
+	public SecurityFilterChain configure(HttpSecurity http) throws Exception {
+		
+		http
+			.authorizeHttpRequests()
+				.antMatchers(HttpMethod.GET, "/").permitAll()
+				.antMatchers(HttpMethod.GET, "/assets/**").permitAll()
+				.antMatchers(HttpMethod.GET, "/about").permitAll()
+				.antMatchers(HttpMethod.GET, "/contact").permitAll()
+				.antMatchers(HttpMethod.GET, "/signup").permitAll()
+				.antMatchers(HttpMethod.POST, "/process_signup").permitAll()
+                                .antMatchers(HttpMethod.POST, "/dashboard").permitAll()
+				.anyRequest().authenticated()
+				.and()
+			.formLogin()
+				.loginPage("/signin")
+				.loginProcessingUrl("/login")
+				.usernameParameter("email")
+				.defaultSuccessUrl("/dashboard")
+				.permitAll()
+				.and()
+			.logout()
+				.invalidateHttpSession(true)
+				.permitAll();
+		
+		return http.build();
+	}
+
+}
+```
+
+## lastly this is my whole assignment 2 demo video
+
+https://user-images.githubusercontent.com/40072417/197344229-ec6f466a-738c-4ef2-8340-b898864ca696.mp4
