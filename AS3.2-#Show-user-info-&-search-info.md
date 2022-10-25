@@ -101,3 +101,4 @@ public List<User> search(String keyword) {
 ```
 
 ## 8. This is full demo of the function
+![search](https://user-images.githubusercontent.com/40072417/197806022-2264c0c2-ea6e-4201-84ad-439e369d00e3.gif)
