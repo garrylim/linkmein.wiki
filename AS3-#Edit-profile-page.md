@@ -112,6 +112,7 @@ public User getUserById(Integer id) {
 
 ## 4. After you done everything run your code as application and this is the demo of my code
 
-https://user-images.githubusercontent.com/40072417/197790295-c989195a-104a-4d98-b31b-b63e8069d539.mp4
+![edit](https://user-images.githubusercontent.com/40072417/197797855-8f28aeae-6405-477d-bc61-36bd238d5f56.gif)
+
 
 
